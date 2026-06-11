@@ -1,0 +1,154 @@
+‎<!DOCTYPE html>
+‎<html lang="fr">
+‎<head>
+‎    <meta charset="UTF-8">
+‎    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+‎    <title>Lukas Tech - Création de Site</title>
+‎    <style>
+‎        /* Style et couleurs calqués sur votre image */
+‎        body {
+‎            background-color: #030712; /* Fond noir/bleu nuit très sombre */
+‎            background-image: 
+‎                linear-gradient(rgba(20, 35, 65, 0.3) 1px, transparent 1px),
+‎                linear-gradient(90deg, rgba(20, 35, 65, 0.3) 1px, transparent 1px);
+‎            background-size: 45px 45px; /* Grille technologique identique à l'image */
+‎            color: #566c89; /* Couleur du texte secondaire bleu-gris */
+‎            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+‎            padding: 20px;
+‎            max-width: 800px;
+‎            margin: 0 auto;
+‎            line-height: 1.8;
+‎        }
+‎
+‎        /* Grand titre principal en dégradé bleu métallique style "LUKAS" */
+‎        .grand-titre-tuto {
+‎            font-size: 32px;
+‎            font-weight: 800;
+‎            text-align: center;
+‎            letter-spacing: 1px;
+‎            margin: 40px 0 10px 0;
+‎            text-transform: uppercase;
+‎            background: linear-gradient(to bottom, #7dd3fc 0%, #38bdf8 40%, #0284c7 100%);
+‎            -webkit-background-clip: text;
+‎            -webkit-text-fill-color: transparent;
+‎        }
+‎
+‎        /* Conteneur principal style bloc transparent */
+‎        .bloc-contenu {
+‎            border: 1px solid #111d33;
+‎            padding: 30px;
+‎            margin-top: 20px;
+‎            margin-bottom: 40px;
+‎            background-color: rgba(4, 9, 20, 0.7);
+‎            border-radius: 4px;
+‎        }
+‎
+‎        /* Titres des étapes en jaune/orange discret */
+‎        .titre-etape-jaune {
+‎            color: #f59e0b; 
+‎            font-size: 16px;
+‎            font-weight: 700;
+‎            letter-spacing: 2px;
+‎            margin-top: 25px;
+‎            margin-bottom: 10px;
+‎            text-transform: uppercase;
+‎        }
+‎
+‎        /* Textes d'instructions secondaires en bleu-gris atténué */
+‎        .texte-instruction {
+‎            font-style: italic;
+‎            color: #4b5e78;
+‎            margin: 5px 0;
+‎            font-size: 14px;
+‎        }
+‎
+‎        /* Blocs de commandes et de codes épurés */
+‎        .code-block {
+‎            background-color: #02040a;
+‎            border-left: 2px solid #38bdf8; /* Ligne cyan à gauche */
+‎            padding: 15px;
+‎            font-family: 'Courier New', Courier, monospace;
+‎            color: #94a3b8;
+‎            overflow-x: auto;
+‎            margin: 15px 0;
+‎            white-space: pre-wrap;
+‎            font-size: 13.5px;
+‎            border-radius: 0 4px 4px 0;
+‎        }
+‎
+‎        /* Raccourcis clavier mis en valeur */
+‎        .touche-clavier {
+‎            color: #ffffff;
+‎            background-color: #1e293b;
+‎            padding: 2px 6px;
+‎            border-radius: 4px;
+‎            border: 1px solid #334155;
+‎            font-family: monospace;
+‎        }
+‎
+‎        /* Message de signature de fin */
+‎        .footer-msg {
+‎            text-align: center;
+‎            font-style: italic;
+‎            color: #334155;
+‎            margin-top: 60px;
+‎            font-size: 12px;
+‎            letter-spacing: 1px;
+‎        }
+‎    </style>
+‎</head>
+‎<body>
+‎
+‎    <!-- TITRE PRINCIPAL DE LA SECTION -->
+‎    <h1 class="grand-titre-tuto">𝗩𝗢𝗜𝗖𝗜 𝗖𝗢𝗠𝗠𝗘𝗡𝗧 𝗖𝗥𝗘𝗘𝗥 𝗩𝗢𝗧𝗥𝗘 𝗦𝗜𝗧𝗘</h1>
+‎
+‎    <!-- BLOC TECHNIQUE DE PRÉPARATION -->
+‎    <div class="bloc-contenu">
+‎        <div class="titre-etape-jaune" style="margin-top: 0; text-align: center;">𝗣𝗥𝗘𝗠𝗜𝗘𝗥 𝗘𝗧𝗔𝗣𝗘 𝗣𝗥𝗘𝗣𝗔𝗥𝗔𝗧𝗜𝗢𝗡</div>
+‎
+‎        <div class="code-block">pkg update && pkg upgrade -y
+‎pkg install python -y
+‎
+‎mkdir mon_site
+‎cd mon_site
+‎nano index.html</div>
+‎
+‎        <div class="titre-etape-jaune">𝗢𝗨𝗧𝗜𝗟𝗦 𝗡𝗘𝗖𝗘𝗦𝗦𝗔𝗜𝗥𝗘</div>
+‎        <div class="texte-instruction">𝑙𝑒 𝑠𝑒𝑟𝑣𝑒𝑎𝑢 𝑑𝑒 𝑣𝑜𝑡𝑟𝑒 𝑠𝑖𝑡𝑒 𝑙𝑒 𝑝𝑙𝑢𝑠 𝑖𝑚𝑝𝑜𝑟𝑡𝑎𝑛𝑡</div>
+‎
+‎        <div class="code-block">&lt;!DOCTYPE html&gt;
+‎&lt;html&gt;
+‎&lt;head&gt;
+‎    &lt;title&gt;Mon Site&lt;/title&gt;
+‎&lt;/head&gt;
+‎&lt;body&gt;
+‎    &lt;h1&gt;Bonjour ! Mon site fonctionne sur Termux.&lt;/h1&gt;
+‎&lt;/body&gt;
+‎&lt;/html&gt;</div>
+‎
+‎        <div class="titre-etape-jaune">𝑓𝑎𝑖𝑡𝑠 𝑐𝑎 𝑝𝑜𝑢𝑟 𝑠𝑎𝑢𝑣𝑒𝑔𝑎𝑟𝑑𝑒 :</div>
+‎        <div class="texte-instruction" style="color: #a3b8cc;">A𝑝𝑝𝑢𝑖𝑒 𝑠𝑢𝑟 <span class="touche-clavier">Ctrl + x</span></div>
+‎
+‎        <div class="titre-etape-jaune">𝑝𝑢𝑖𝑠 𝑓𝑎𝑖𝑡𝑠 𝑐𝑎 𝑡𝑜𝑢𝑡 𝑚𝑒𝑡𝑡𝑟𝑒𝑧 𝑣𝑜𝑡𝑟𝑒𝑠 𝑠𝑖𝑡𝑒 𝑒𝑛 𝑙𝑖𝑔𝑛𝑒 :</div>
+‎        <div class="code-block">python -m http.server 8080</div>
+‎
+‎        <div class="titre-etape-jaune">𝑎𝑙𝑙𝑒𝑟 𝑙𝑒 𝑐𝒉𝑒𝑟𝑐𝒉𝑒𝑟 :</div>
+‎        <div class="code-block">http://localhost:8080</div>
+‎
+‎        <div class="titre-etape-jaune">𝑝𝑜𝑢𝑟 𝑎𝑟𝑟𝑒𝑡𝑒 𝑙𝑒 𝑠𝑒𝑟𝑣𝑒𝑢𝑟 : 𝐷𝑎𝑛𝑠 𝑡𝑒𝑟𝑚𝑢𝑥</div>
+‎        <div class="texte-instruction" style="color: #a3b8cc;">𝑎𝑝𝑝𝑢𝑖𝑒 𝑠𝑢𝑟 <span class="touche-clavier">Ctrl + c</span></div>
+‎
+‎        <div class="titre-etape-jaune">𝐼𝑛𝑠𝑡𝑎𝑙𝑙𝑎𝑡𝑖о𝑛 𝑎 𝑛𝑒 𝑝𝑎𝑠 𝑟𝑎𝑡𝑒 :</div>
+‎        <div class="code-block">pkg install apache2 -y
+‎apachectl start</div>
+‎
+‎        <div class="titre-etape-jaune">𝐼𝑛𝑠𝑡𝑎𝑙𝑙𝑒𝑟 𝑒𝑛𝑠𝑢𝑖𝑡𝑒 :</div>
+‎        <div class="code-block">/data/data/com.termux/files/usr/share/apache2/default-site/htdocs</div>
+‎    </div>
+‎
+‎    <!-- SIGNATURE DE FIN -->
+‎    <div class="footer-msg">𝑏𝑖𝑒𝑛 𝑑𝑎𝑛𝑠 𝑙𝑢𝑘𝑎𝑠 𝑡𝑒𝑐𝒉 𝟸𝟶𝟸𝟼</div>
+‎
+‎</body>
+‎</html>
+‎

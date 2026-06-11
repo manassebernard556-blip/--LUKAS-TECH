@@ -1,0 +1,296 @@
+‎<!DOCTYPE html>
+‎<html lang="fr">
+‎<head>
+‎    <meta charset="UTF-8">
+‎    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+‎    <title>Lukas Digital - Guide Officiel</title>
+‎    <style>
+‎        /* Style et couleurs calqués sur votre image */
+‎        body {
+‎            background-color: #030712; /* Fond noir/bleu nuit très sombre */
+‎            background-image: 
+‎                linear-gradient(rgba(20, 35, 65, 0.3) 1px, transparent 1px),
+‎                linear-gradient(90deg, rgba(20, 35, 65, 0.3) 1px, transparent 1px);
+‎            background-size: 45px 45px; /* Grille technologique identique à l'image */
+‎            color: #566c89; /* Couleur du texte secondaire de la capture */
+‎            font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+‎            padding: 20px;
+‎            max-width: 800px;
+‎            margin: 0 auto;
+‎            line-height: 1.8;
+‎            scroll-behavior: smooth;
+‎        }
+‎
+‎        /* En-tête bleu-gris très discret */
+‎        .header-sub {
+‎            text-align: center;
+‎            font-size: 11px;
+‎            letter-spacing: 4px;
+‎            color: #435875;
+‎            margin-top: 60px;
+‎            margin-bottom: 20px;
+‎            text-transform: uppercase;
+‎        }
+‎
+‎        /* Grand titre avec effet dégradé bleu comme "LUKAS TECH" */
+‎        .grand-titre {
+‎            font-size: 75px;
+‎            font-weight: 800;
+‎            text-align: center;
+‎            letter-spacing: 2px;
+‎            margin: 10px 0 25px 0;
+‎            text-transform: uppercase;
+‎            background: linear-gradient(to bottom, #7dd3fc 0%, #38bdf8 40%, #0284c7 100%);
+‎            -webkit-background-clip: text;
+‎            -webkit-text-fill-color: transparent;
+‎            font-stretch: condensed;
+‎        }
+‎
+‎        /* Sous-titre espacé en Jaune/Orange discret */
+‎        .sous-titre-jaune {
+‎            color: #f59e0b; 
+‎            font-size: 15px;
+‎            font-weight: 700;
+‎            text-align: center;
+‎            letter-spacing: 8px;
+‎            margin-bottom: 45px;
+‎            text-transform: uppercase;
+‎        }
+‎
+‎        /* Paragraphe de description principal */
+‎        .description-principale {
+‎            text-align: center;
+‎            font-style: italic;
+‎            font-size: 16px;
+‎            color: #4b5e78; /* Même bleu atténué que l'image */
+‎            max-width: 650px;
+‎            margin: 0 auto 50px auto;
+‎        }
+‎
+‎        /* Ligne verticale cyan métallique */
+‎        .separateur-vertical {
+‎            width: 1px;
+‎            height: 90px;
+‎            background: linear-gradient(to bottom, #0284c7, transparent);
+‎            margin: 0 auto 60px auto;
+‎        }
+‎
+‎        /* Tableau technique au style épuré */
+‎        .table-info {
+‎            width: 100%;
+‎            margin-bottom: 50px;
+‎            border-collapse: collapse;
+‎            font-size: 13px;
+‎        }
+‎        .table-info th {
+‎            color: #f59e0b;
+‎            text-align: left;
+‎            padding: 6px;
+‎            letter-spacing: 2px;
+‎            font-weight: bold;
+‎        }
+‎        .table-info td {
+‎            color: #a3b8cc;
+‎            padding: 6px;
+‎        }
+‎
+‎        /* Grand bloc transparent avec bordure fine */
+‎        .grand-tableau {
+‎            width: 100%;
+‎            border: 1px solid #111d33;
+‎            border-collapse: collapse;
+‎            margin-bottom: 40px;
+‎            background-color: rgba(4, 9, 20, 0.7);
+‎        }
+‎        .grand-tableau td {
+‎            width: 50%;
+‎            border: 1px solid #111d33;
+‎            vertical-align: top;
+‎            padding: 25px;
+‎        }
+‎
+‎        .titre-planning {
+‎            color: #f59e0b;
+‎            font-weight: bold;
+‎            margin-top: 0;
+‎            margin-bottom: 20px;
+‎            letter-spacing: 2px;
+‎        }
+‎        .liste-planning {
+‎            list-style: none;
+‎            padding: 0;
+‎            margin: 0;
+‎        }
+‎        .liste-planning li {
+‎            margin-bottom: 12px;
+‎            font-style: italic;
+‎            font-size: 14px;
+‎            color: #566c89;
+‎        }
+‎
+‎        /* Code source dans le ton sombre de la page */
+‎        .code-block {
+‎            background-color: #02040a;
+‎            border-left: 2px solid #38bdf8;
+‎            padding: 15px;
+‎            font-family: monospace;
+‎            color: #94a3b8;
+‎            overflow-x: auto;
+‎            margin: 15px 0;
+‎            white-space: pre-wrap;
+‎            font-size: 13px;
+‎        }
+‎
+‎        .section-titre-bleu {
+‎            color: #38bdf8;
+‎            font-size: 18px;
+‎            margin-top: 0;
+‎            letter-spacing: 1px;
+‎        }
+‎        .titre-section-jaune {
+‎            color: #f59e0b;
+‎            font-weight: bold;
+‎            margin-top: 25px;
+‎            margin-bottom: 5px;
+‎            font-size: 14px;
+‎        }
+‎        .texte-italique {
+‎            font-style: italic;
+‎            color: #4b5e78;
+‎            margin: 5px 0;
+‎            font-size: 13px;
+‎        }
+‎
+‎        /* Conteneurs de sections unifiées */
+‎        .bloc-contenu {
+‎            border: 1px solid #111d33;
+‎            padding: 30px;
+‎            margin-bottom: 40px;
+‎            background-color: rgba(4, 9, 20, 0.7);
+‎        }
+‎
+‎        /* Bouton interactif discret et élégant */
+‎        .btn-navigation {
+‎            display: block;
+‎            width: 240px;
+‎            margin: 40px auto;
+‎            padding: 14px;
+‎            background-color: transparent;
+‎            color: #f59e0b;
+‎            border: 1px solid #f59e0b;
+‎            font-size: 13px;
+‎            font-weight: bold;
+‎            text-align: center;
+‎            text-decoration: none;
+‎            letter-spacing: 3px;
+‎            transition: all 0.3s ease;
+‎        }
+‎        .btn-navigation:hover {
+‎            background-color: #f59e0b;
+‎            color: #030712;
+‎        }
+‎
+‎        .footer-msg {
+‎            text-align: center;
+‎            font-style: italic;
+‎            color: #334155;
+‎            margin-top: 60px;
+‎            font-size: 12px;
+‎            letter-spacing: 1px;
+‎        }
+‎    </style>
+‎</head>
+‎<body>
+‎
+‎    <!-- SECTION EN-TÊTE IDENTIQUE À LA CAPTURE -->
+‎    <div class="header-sub">𝙻𝚄𝙺𝙰𝚂 𝙳𝙸𝙶𝙸𝚃𝙰𝙻  ╴𝟶  ╸ 𝙶𝚄𝙸𝙳𝙴 𝙾𝙵𝙵𝙸𝙲𝙸𝙴𝙻╶ 𝙴𝙳𝙸𝚃𝙸𝙾𝙽 𝟸𝟶𝟸𝟼</div>
+‎    <h1 class="grand-titre">LUKAS TECH</h1>
+‎    <div class="sous-titre-jaune">𝖢𝖮𝖭𝖲𝖳𝖱𝖴𝖨𝖲 𝖳𝖮𝖭 𝖯𝖱𝖮𝖯𝖱𝖮𝖩𝖤𝖳</div>
+‎    
+‎    <p class="description-principale">
+‎        De zéro à l'assistant vocal IA depuis ton téléphone Android — inspiré de l'ingénieur lukas dans les technologies professionnelles.
+‎    </p>
+‎
+‎    <div class="separateur-vertical"></div>
+‎
+‎    <!-- TABLEAU TECHNIQUE DES SPÉCIFICATIONS -->
+‎    <table class="table-info">
+‎        <tr>
+‎            <th>𝖯𝖫A𝖳𝖤𝖥𝖮𝖱𝖬𝖤</th>
+‎            <td>A𝖭𝖣𝖱𝖮𝖨𝖣</td>
+‎            <th>A𝖴𝖳𝖤𝖴𝖱</th>
+‎            <td>𝙻𝚄𝙺𝙰𝚂 𝙳𝙸𝙶𝙸𝚃𝙰𝙻 𝟶</td>
+‎        </tr>
+‎        <tr>
+‎            <th>𝖫A𝖭𝖦A𝖦𝖤 𝙲𝙾𝙳𝙴</th>
+‎            <td>JS / BASH</td>
+‎            <th>𝖵𝖤𝖱𝖲𝖨𝖮𝖭</th>
+‎            <td>𝟺.𝟶</td>
+‎            <th>𝖲A𝖨𝖲𝙾𝖭</th>
+‎            <td>𝟸𝟶𝟸𝟼</td>
+‎        </tr>
+‎    </table>
+‎
+‎    <!-- LE GRAND BLOC DIVISÉ EN DEUX -->
+‎    <table class="grand-tableau">
+‎        <tr>
+‎            <td>
+‎                <div class="titre-planning">𝖯𝖫A𝖭𝖨𝖭𝖦 𝖳𝖤𝖢𝖧</div>
+‎                <ul class="liste-planning">
+‎                    <li>𝟶𝟷 𝐿𝑖𝑑𝑒𝑒─𝑝𝑜𝑢𝑟𝑞𝑢𝑜𝑖 𝐋𝐔𝐊𝐀𝐒 ?</li>
+‎                    <li>𝟶𝟸 𝑙𝑒𝑠 𝑜𝑢𝑡𝑖𝑙𝑠 𝑛𝑒𝑐𝑒𝑠𝑠𝑎𝑖𝑟𝑠</li>
+‎                    <li>𝟶𝟹 𝑎𝑙𝑎𝑟𝑚𝑒 & 𝑟𝑎𝑝𝑝𝑒𝑙𝑠</li>
+‎                    <li>𝟶𝟺 𝑎𝑗𝑜𝑢𝑡𝑒𝑟 𝑙'𝑖𝑑𝑒𝑒</li>
+‎                    <li>𝟶𝟻 𝑐𝑜𝑚𝑚𝑎𝑛𝑑𝑒 𝑣𝑜𝑐𝑎𝑙𝑒</li>
+‎                </ul>
+‎            </td>
+‎            <td>
+‎                <div class="titre-planning" style="color: #38bdf8;">ℹ️ INFO SYSTEME</div>
+‎                <p class="texte-italique" style="margin: 0;">
+‎                    lucas a etait creer dans le but des vous donner des acces ou vous aves eu des limite booster vos connexion dans vos navigation et vous pouvait profitez des sait benefices venaiz avoir la connexion sans limiter avoir plus d'idees dans vos projet
+‎                </p>
+‎            </td>
+‎        </tr>
+‎    </table>
+‎
+‎    <!-- BLOC 1 : BOT WHATSAPP -->
+‎    <div class="bloc-contenu">
+‎        <h2 class="section-titre-bleu">𝗘𝗦𝗣𝗔𝗖𝗘 𝗘𝗡𝗩𝗜𝗥𝗢𝗡𝗡𝗘𝗠𝗘𝗡𝗧 (BOT)</h2>
+‎        
+‎        <div class="code-block">pkg update && pkg upgrade
+‎pkg install git nodejs libwebp 
+‎ffmpeg imagemagick
+‎
+‎git clone 
+‎https://github.com</div>
+‎
+‎        <div class="titre-section-jaune">𝗢𝗨𝗧𝗜𝗟𝗦 𝗡𝗘𝗖𝗘𝗦𝗦𝗔𝗜𝗥𝗘</div>
+‎        <div class="texte-italique">𝑙𝑒 𝑠𝑒𝑟𝑣𝑒𝑎𝑢 𝑑𝑒 𝑣𝑜𝑡𝑟𝑒 𝑏𝑜𝑡</div>
+‎
+‎        <div class="code-block">client.on('message', async (m) => {
+‎    const isGroup = m.key.remoteJid.endsWith('@g.us');
+‎    const sender = m.key.participant;
+‎    const body = m.message.conversation || m.message.extendedTextMessage?.text;
+‎
+‎    if (isGroup && body.includes('http')) {
+‎        await client.sendMessage(m.key.remoteJid, { delete: m.key });
+‎        await client.sendMessage(m.key.remoteJid, { 
+‎            text: `⚠️ @${sender.split('@')} ⚠️ 𝐥𝐞𝐬 𝐥𝐢𝐞𝐧 𝐧𝐞 𝐬𝐨𝐧𝐭 𝐩𝐚𝐬 𝐚𝐮𝐭𝐨𝐫𝐢𝐬𝐞 𝐬𝐚𝐧𝐬 l'𝐚𝐜𝐜𝐨𝐫𝐝 𝐝𝐞𝐬 𝐚𝐝𝐦𝐢𝐧𝐢𝐬𝐭𝐫𝐚𝐭𝐞𝐮𝐫`,
+‎            mentions: [sender]
+‎        });
+‎    }
+‎});</div>
+‎
+‎        <div class="titre-section-jaune">𝐼𝑛𝑠𝑡𝑎𝑙𝑙𝑒𝑟 𝑝𝑜𝑢𝑟 𝑒𝑣𝑖𝑡𝑒 𝑞𝑢𝑒 𝑙𝑒 𝑏𝑜𝑡 𝑏𝑢𝑔𝑔</div>
+‎        <div class="code-block">npm install -g pm2
+‎pm2 start index.js --name monbot</div>
+‎
+‎        <div class="titre-section-jaune">𝐼𝑛𝑠𝑡𝑎𝑙𝑙𝑒𝑟 𝑝𝑜𝑢𝑟 𝑞𝑢𝑒 𝑡𝑒𝑟𝑚𝑢𝑥 𝑛𝑒 𝑝𝑒𝑟 𝑝𝑎𝑠 𝑣𝑜𝑡𝑟𝑒 𝑠𝑒𝑠𝑠𝑖𝑜َن</div>
+‎        <div class="code-block">termux-wake-lock</div>
+‎    </div>
+‎
+‎    <!-- BOUTON DE NAVIGATION -->
+‎    <a href="#tuto-site" class="btn-navigation">𝐂𝐑𝐄𝐄𝐑 𝐔𝐍 𝐒𝐈𝐓𝐄</a>
+‎
+‎    <!-- BLOC 2 : TUTORIEL CRÉATION SITE -->
+‎
